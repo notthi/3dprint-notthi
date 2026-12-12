@@ -4,6 +4,9 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "プライバシーポリシー | 3Dプリントラボ",
   description: "3Dプリントラボのプライバシーポリシー・Cookie・個人情報の取り扱いについて説明します。",
+  alternates: {
+    canonical: "https://3dprint.notthi.com/privacy",
+  },
 };
 
 const sections = [
