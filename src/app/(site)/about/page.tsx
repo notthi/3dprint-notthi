@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "このサイトについて | 3Dプリントラボ",
   description:
     "3Dプリントラボの運営者情報・サイトの目的・アフィリエイトポリシーについて説明します。",
+  alternates: {
+    canonical: "https://3dprint.notthi.com/about",
+  },
 };
 
 export default function AboutPage() {
