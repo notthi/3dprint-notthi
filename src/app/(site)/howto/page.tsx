@@ -32,7 +32,7 @@ export default function HowtoPage() {
       {/* Page Hero */}
       <section
         style={{
-          background: "linear-gradient(135deg, #f2ece2 0%, #0d1f17 100%)",
+          background: "linear-gradient(135deg, #f2ece2 0%, #fffcf7 100%)",
           borderBottom: "1px solid #e4dccd",
           padding: "3rem 1.5rem",
         }}
