@@ -37,8 +37,8 @@ export function Tip({ title, children }: { title?: string; children: ReactNode }
 
 export function Warn({ title, children }: { title?: string; children: ReactNode }) {
   return (
-    <div className="blk-lead" style={{ backgroundColor: "#1c1a0e", border: `1px solid ${C.amber}`, borderRadius: "0.75rem", padding: "1.5rem", marginBottom: "2rem" }}>
-      {title && <p style={{ color: C.amber, fontWeight: 700, fontSize: "0.9rem", marginBottom: "0.5rem" }}>⚠ {title}</p>}
+    <div className="blk-lead" style={{ backgroundColor: "#fbeed3", border: `1px solid ${C.amber}`, borderRadius: "0.75rem", padding: "1.5rem", marginBottom: "2rem" }}>
+      {title && <p style={{ color: "#7a4f00", fontWeight: 700, fontSize: "0.9rem", marginBottom: "0.5rem" }}>⚠ {title}</p>}
       {children}
     </div>
   );
